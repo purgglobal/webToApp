@@ -1,0 +1,32 @@
+{
+  "name": "websitetoapp",
+  "version": "0.1.0",
+  "description": "Convert web codebases into Expo React Native apps",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "websitetoapp": "bin/websitetoapp.js"
+  },
+  "scripts": {
+    "start": "node bin/websitetoapp.js",
+    "test": "node --test",
+    "lint": "eslint src test bin"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.28.5",
+    "@babel/traverse": "^7.28.5",
+    "@babel/types": "^7.28.5",
+    "@babel/generator": "^7.28.5",
+    "parse5": "^8.0.0",
+    "postcss": "^8.5.6",
+    "postcss-safe-parser": "^6.0.0",
+    "purg-core": "github:purgglobal/purg#2.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2"
+  }
+}
